@@ -20,7 +20,7 @@ We aim to respond within 2 business days.
 Tap the **+ New Shift** button on the **Jobs** screen (or **+** inside any job's shift list) to log a shift quickly. Enter your start/end time, tips, and any notes, then save. You can configure default jobs, start times, and location-based job selection under **Settings → Shift Defaults**, and choose which optional fields appear under **Settings → Visible Shift Fields** (or customize them per job when editing a job).
 
 ### Can I log shifts with Siri, Shortcuts, or the Action Button?
-Yes. Say **"Log a shift in Tip Sheet"** to Siri, add the **Log Quick Shift** action in Apple's **Shortcuts** app, or assign it to your iPhone's **Action Button** to jump straight into shift logging.
+Yes. Say **"Log a shift in Tip Sheet"** to Siri, add the **Log Shift** action in Apple's **Shortcuts** app, or assign it to your iPhone's **Action Button** to jump straight into shift logging.
 
 ### How do Shift Reminders work?
 When editing a job under **Jobs**, you can enable optional shift-end reminders:
@@ -57,7 +57,7 @@ Open the **Reports** tab to view interactive charts by Day, Week, or Month:
 ### How do Earnings &amp; Savings Goals work?
 Tap the **target icon** in the top-left of the **Jobs** screen (or tap **Set a Weekly Goal** if you haven't created one yet) to create and manage goals. Tip Sheet 2 supports three goal types:
 - **Recurring Target:** Track **Total Earnings** or **Net Tips Only** on a **Weekly**, **Monthly**, or single-job **Pay Period** cycle (aligned to each job's pay schedule and displayed inside Pay Period Details).
-- **Savings Milestone (Pro):** Save toward a one-time target with an optional starting balance, target date, and automatic set-aside rule (**Full Amount**, **Percentage**, **Fixed per Shift**, or **Cash Tips Only**).
+- **Savings Milestone (Pro):** Save toward a one-time target with an optional starting balance, target date, and automatic set-aside rule (**All Matching Earnings**, **Percentage Set-Aside**, **Fixed Amount per Shift**, or **Cash Tips Only**).
 - **Rate Benchmark (Pro):** Track your rolling 30-day **Hourly Rate** or **Per-Shift Average** across one job or all jobs.
 
 ### How do I pin or unpin goals on the Jobs screen?
@@ -68,7 +68,7 @@ Toggle **Pin to Jobs Screen** when creating or editing a goal, or long-press a g
 - **Language:** Tip Sheet 2 is available in **English** and **Spanish (Español)**. It follows your iOS language automatically, or you can choose a preferred language under iOS **Settings → Apps → Tip Sheet → Language**.
 
 ### How do I export my data?
-Go to **Settings → Export Data** to generate a CSV of your shifts, which you can open in Numbers, Excel, or any spreadsheet app.
+Go to **Settings → Export Data to CSV** to generate a CSV of your shifts, which you can open in Numbers, Excel, or any spreadsheet app.
 
 ### What does Tip Sheet 2 Pro unlock?
 Tip Sheet 2 Pro is a one-time lifetime unlock (no subscription) that removes the free tier's 15-shift limit and unlocks unlimited active goals, **Savings Milestones**, **Rate Benchmarks**, pinning up to **3** goals on the Jobs screen, and dashed **Goal Lines** on Reports charts. (The free tier includes 1 active recurring goal, and shifts imported from Tip Sheet v1 do not count toward the 15-shift limit.)
