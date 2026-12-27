@@ -5,13 +5,13 @@ title: Privacy Policy — Tip Sheet 2
 
 # Privacy Policy for Tip Sheet 2
 
-_Last updated: November 14, 2026_
+_Last updated: December 27, 2026_
 
 Tip Sheet 2 ("the app") is designed with your privacy as a priority. This policy explains what information the app collects, how it is used, and the choices you have.
 
 ## Information Stored on Your Device and in Your iCloud
 
-Tip Sheet 2 stores all of your shift, job, tip, and earnings data locally on your device using Apple's SwiftData framework. If you have iCloud enabled, this data is automatically synced to your personal iCloud account via CloudKit, and your app preferences (such as default shift settings and visible fields) sync via Apple's iCloud Key-Value Storage, so everything stays up to date across your own Apple devices.
+Tip Sheet 2 stores all of your shift, job, tip, earnings, and goal data (including goal titles, targets, dates, and notes) locally on your device using Apple's SwiftData framework. If you have iCloud enabled, this data is automatically synced to your personal iCloud account via CloudKit, and your app preferences (such as default shift settings, visible fields, and chart display preferences) sync via Apple's iCloud Key-Value Storage, so everything stays up to date across your own Apple devices.
 
 **We do not have access to this data.** It never leaves Apple's ecosystem and is not transmitted to any server operated by the developer.
 
@@ -28,10 +28,10 @@ Location data is processed strictly on-device and is never transmitted off your 
 Tip Sheet 2 uses Firebase Analytics (provided by Google) to understand how the app is used in aggregate and to improve the product. The analytics data collected is limited to general, anonymous usage and app lifecycle information (such as screen views, feature interactions, and session activity).
 
 **We never send any of the following to analytics:**
-- Monetary values (tips, wages, sales, earnings)
+- Monetary values (tips, wages, sales, earnings, or goal target amounts)
 - Hours worked
-- Job names or employer information
-- Shift notes or star ratings
+- Job names, goal titles, or employer information
+- Shift or goal notes, or star ratings
 - Any other personally identifying information
 
 Analytics data is associated only with an anonymous app-instance identifier managed by Firebase and is not linked to your identity or used for tracking across other apps or websites.

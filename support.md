@@ -23,7 +23,7 @@ Tap the **+** button on the main screen to log a new shift. Enter your start/end
 Go to **Settings → Import Tip Sheet Backup** and select either a `.tsjson` backup file or a `.csv` data export from the original Tip Sheet app. Imported shifts are preserved in your history and **do not count toward the 15-shift free tier limit**.
 
 ### How does iCloud sync work?
-If you're signed into iCloud, Tip Sheet 2 automatically syncs your shifts, jobs, and preferences across all of your Apple devices using Apple's CloudKit and iCloud Key-Value Storage.
+If you're signed into iCloud, Tip Sheet 2 automatically syncs your shifts, jobs, goals, and preferences across all of your Apple devices using Apple's CloudKit and iCloud Key-Value Storage.
 
 You can check your sync health anytime under **Settings → iCloud**:
 - **On** (with a **Last synced** timestamp) — your data is backed up and syncing normally.
@@ -41,18 +41,28 @@ To log tips you receive from coworkers (in addition to tips you pay out), enable
 Open the **Reports** tab to view interactive charts by Day, Week, or Month:
 - **Recent** shows rolling time windows that include today's shifts.
 - **Year over Year** lets you compare the same week or month across different years.
+- **Goal Lines (Pro):** Toggle **Show Goal Line** in the Reports filter menu to overlay your active weekly, monthly, pay-period, or per-shift goal as a dashed target line on charts.
+
+### How do Earnings &amp; Savings Goals work?
+Tap the **target icon** in the top-left of the **Jobs** screen (or tap **Set a Weekly Goal** if you haven't created one yet) to create and manage goals. Tip Sheet 2 supports three goal types:
+- **Recurring Target:** Track **Total Earnings** or **Net Tips Only** on a **Weekly**, **Monthly**, or single-job **Pay Period** cycle (aligned to each job's pay schedule and displayed inside Pay Period Details).
+- **Savings Milestone (Pro):** Save toward a one-time target with an optional starting balance, target date, and automatic set-aside rule (**Full Amount**, **Percentage**, **Fixed per Shift**, or **Cash Tips Only**).
+- **Rate Benchmark (Pro):** Track your rolling 30-day **Hourly Rate** or **Per-Shift Average** across one job or all jobs.
+
+### How do I pin or unpin goals on the Jobs screen?
+Toggle **Pin to Jobs Screen** when creating or editing a goal, or long-press a goal (or tap the **…** menu on its detail screen) to **Pin** or **Unpin** it. Free users can pin **1** active goal; **Tip Sheet 2 Pro** users can pin up to **3** goals at once and swipe horizontally between them on the Jobs screen. Tap any pinned goal card to jump directly to its pace breakdown and history chart.
 
 ### How do I export my data?
 Go to **Settings → Export Data** to generate a CSV of your shifts, which you can open in Numbers, Excel, or any spreadsheet app.
 
 ### What does Tip Sheet 2 Pro unlock?
-Tip Sheet 2 Pro is a one-time purchase that removes the free tier's 15-shift limit. It's a lifetime unlock — no subscription. (Shifts imported from Tip Sheet v1 do not count toward the 15-shift limit.)
+Tip Sheet 2 Pro is a one-time lifetime unlock (no subscription) that removes the free tier's 15-shift limit and unlocks unlimited active goals, **Savings Milestones**, **Rate Benchmarks**, pinning up to **3** goals on the Jobs screen, and dashed **Goal Lines** on Reports charts. (The free tier includes 1 active recurring goal, and shifts imported from Tip Sheet v1 do not count toward the 15-shift limit.)
 
 ### I purchased Pro but it's not showing up.
 Open **Settings → Restore Purchase**. If the issue persists, contact us via **Settings → Contact Support** or email **support@tipsheetapp.com** with your Apple ID email and we'll help sort it out.
 
 ### Where is my data stored?
-All data is stored locally on your device using Apple's SwiftData framework. If iCloud is enabled, it also syncs to your personal iCloud account. The developer never has access to your financial or shift data.
+All data is stored locally on your device using Apple's SwiftData framework. If iCloud is enabled, it also syncs to your personal iCloud account. The developer never has access to your financial, shift, or goal data.
 
 ### How do I delete my data?
 Deleting the app removes all local data. To also remove iCloud-synced data, go to iOS **Settings → [Your Name] → iCloud → Manage Account Storage → Tip Sheet 2** and delete the data there.

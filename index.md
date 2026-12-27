@@ -41,6 +41,10 @@ Glance at your earnings on the cover screen, or unfold for full interactive char
     <p>Log a shift in seconds with your default job and start time, or let Tip Sheet 2 suggest your nearest job based on location.</p>
   </div>
   <div class="feature-card">
+    <h3>Earnings &amp; Savings Goals</h3>
+    <p>Track weekly, monthly, or pay-period income targets, build Pro savings milestones with automatic per-shift set-aside rules, or monitor hourly and per-shift benchmarks right from the Jobs screen.</p>
+  </div>
+  <div class="feature-card">
     <h3>Jobs, Positions &amp; Overtime</h3>
     <p>Manage multiple jobs with separate positions, effective-dated hourly rates, and daily or weekly overtime rules.</p>
   </div>
@@ -50,11 +54,11 @@ Glance at your earnings on the cover screen, or unfold for full interactive char
   </div>
   <div class="feature-card">
     <h3>Reports &amp; Year-over-Year</h3>
-    <p>Explore rolling windows (including today's shifts) by day, week, or month, and compare performance <strong>Year over Year</strong>.</p>
+    <p>Explore rolling windows (including today's shifts) by day, week, or month, compare <strong>Year over Year</strong>, and overlay dashed <strong>Goal target lines</strong> on your charts with Pro.</p>
   </div>
   <div class="feature-card">
     <h3>Pay Period Summaries</h3>
-    <p>See weekly, biweekly, or custom pay period breakdowns before payday — including hours, wages, and net tips.</p>
+    <p>See weekly, biweekly, or custom pay period breakdowns before payday — including hours, wages, net tips, and pay-period goal progress.</p>
   </div>
   <div class="feature-card">
     <h3>Tip Sheet v1 Import</h3>
