@@ -61,8 +61,8 @@ Glance at your earnings on the cover screen, or unfold for full interactive char
     <p>Configure tip-out rules by position and track both tips paid out and <strong>Tips from Others</strong> received from coworkers.</p>
   </div>
   <div class="feature-card">
-    <h3>Reports, Insights &amp; Year-over-Year</h3>
-    <p>Explore rolling windows (including today's shifts) by day, week, or month, compare <strong>Year over Year</strong>, view on-device AI insights, and overlay dashed <strong>Goal target lines</strong> with Pro.</p>
+    <h3>Reports &amp; Year-over-Year</h3>
+    <p>Explore rolling windows (including today's shifts) by day, week, or month, compare <strong>Year over Year</strong>, and overlay dashed <strong>Goal target lines</strong> on your charts with Pro.</p>
   </div>
   <div class="feature-card">
     <h3>Pay Period Summaries</h3>

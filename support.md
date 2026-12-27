@@ -52,7 +52,6 @@ To log tips you receive from coworkers (in addition to tips you pay out), enable
 Open the **Reports** tab to view interactive charts by Day, Week, or Month:
 - **Recent** shows rolling time windows that include today's shifts.
 - **Year over Year** lets you compare the same week or month across different years.
-- **Insights:** Tap the insights button in Reports to see key earning metrics and optional on-device AI summaries on supported devices.
 - **Goal Lines (Pro):** Toggle **Show Goal Line** in the Reports filter menu to overlay your active weekly, monthly, pay-period, or per-shift goal as a dashed target line on charts.
 
 ### How do Earnings &amp; Savings Goals work?
