@@ -23,6 +23,11 @@ If you grant location permission, Tip Sheet 2 uses your location on-device via A
 
 Location data is processed strictly on-device and is never transmitted off your device or shared with third parties.
 
+## Notifications &amp; On-Device AI Insights
+
+- **Local Notifications:** Optional shift-end reminders (geofenced or scheduled) are scheduled locally on your device using Apple's `UserNotifications` framework. Tip Sheet 2 does not operate remote push notification servers or collect push device tokens.
+- **On-Device AI Insights:** Optional earnings summaries in Reports use Apple's on-device Foundation Models on supported devices. Your earnings data is processed locally and is never sent to external AI servers.
+
 ## Analytics
 
 Tip Sheet 2 uses Firebase Analytics (provided by Google) to understand how the app is used in aggregate and to improve the product. The analytics data collected is limited to general, anonymous usage and app lifecycle information (such as screen views, feature interactions, and session activity).

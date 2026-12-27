@@ -17,7 +17,18 @@ We aim to respond within 2 business days.
 ## Frequently Asked Questions
 
 ### How do I add a shift?
-Tap the **+** button on the main screen to log a new shift. Enter your start/end time, tips, and any notes, then save. You can configure default jobs, start times, and location-based job selection under **Settings → Shift Defaults**.
+Tap the **+ New Shift** button on the **Jobs** screen (or **+** inside any job's shift list) to log a shift quickly. Enter your start/end time, tips, and any notes, then save. You can configure default jobs, start times, and location-based job selection under **Settings → Shift Defaults**, and choose which optional fields appear under **Settings → Visible Shift Fields** (or customize them per job when editing a job).
+
+### Can I log shifts with Siri, Shortcuts, or the Action Button?
+Yes. Say **"Log a shift in Tip Sheet"** to Siri, add the **Log Quick Shift** action in Apple's **Shortcuts** app, or assign it to your iPhone's **Action Button** to jump straight into shift logging.
+
+### How do Shift Reminders work?
+When editing a job under **Jobs**, you can enable optional shift-end reminders:
+- **When Leaving Work (Geofenced):** Sends a reminder after you spend your chosen dwell time at a job's saved location and leave. Requires **Always** Location permission and Notifications enabled.
+- **Scheduled:** Sends a reminder on your chosen weekdays and time of day.
+- **Actions:** Tap a reminder to open Quick Shift directly, or long-press to **Snooze for 1 Hour**.
+
+If a geofenced reminder isn't firing, make sure **Location** is set to **Always** and **Notifications** are allowed in iOS **Settings → Apps → Tip Sheet**, and that the job has a saved location set.
 
 ### How do I import data from the original Tip Sheet (v1)?
 Go to **Settings → Import Tip Sheet Backup** and select either a `.tsjson` backup file or a `.csv` data export from the original Tip Sheet app. Imported shifts are preserved in your history and **do not count toward the 15-shift free tier limit**.
@@ -41,6 +52,7 @@ To log tips you receive from coworkers (in addition to tips you pay out), enable
 Open the **Reports** tab to view interactive charts by Day, Week, or Month:
 - **Recent** shows rolling time windows that include today's shifts.
 - **Year over Year** lets you compare the same week or month across different years.
+- **Insights:** Tap the insights button in Reports to see key earning metrics and optional on-device AI summaries on supported devices.
 - **Goal Lines (Pro):** Toggle **Show Goal Line** in the Reports filter menu to overlay your active weekly, monthly, pay-period, or per-shift goal as a dashed target line on charts.
 
 ### How do Earnings &amp; Savings Goals work?
@@ -51,6 +63,10 @@ Tap the **target icon** in the top-left of the **Jobs** screen (or tap **Set a W
 
 ### How do I pin or unpin goals on the Jobs screen?
 Toggle **Pin to Jobs Screen** when creating or editing a goal, or long-press a goal (or tap the **…** menu on its detail screen) to **Pin** or **Unpin** it. Free users can pin **1** active goal; **Tip Sheet 2 Pro** users can pin up to **3** goals at once and swipe horizontally between them on the Jobs screen. Tap any pinned goal card to jump directly to its pace breakdown and history chart.
+
+### How do I change the currency or app language?
+- **Currency:** Tip Sheet 2 automatically uses your device's region currency. To override it, go to **Settings → Currency** and choose from `USD`, `EUR`, `GBP`, `CAD`, `MXN`, or `AUD` (your selection syncs across your devices via iCloud).
+- **Language:** Tip Sheet 2 is available in **English** and **Spanish (Español)**. It follows your iOS language automatically, or you can choose a preferred language under iOS **Settings → Apps → Tip Sheet → Language**.
 
 ### How do I export my data?
 Go to **Settings → Export Data** to generate a CSV of your shifts, which you can open in Numbers, Excel, or any spreadsheet app.
